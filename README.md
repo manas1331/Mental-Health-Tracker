@@ -42,6 +42,12 @@ By combining conversational AI with physiological data analysis, our system offe
 ### Profile Page
 ![image](https://github.com/user-attachments/assets/e564c6aa-a18c-473a-9db4-7dee168f76fb)
 
+### Tailored llm responses
+![Tailored llm response](llm_responses.jpeg)
+[Download the full report (PDF)](Mental_Health_Tracker_TDL_Project.pdf)
+
+
+
 ## License
 This project is licensed under the [MIT License](LICENSE).
  
